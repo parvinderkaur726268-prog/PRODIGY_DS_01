@@ -203,17 +203,16 @@ If you found this project helpful,
 
 # 👨‍💻 Author
 
-**Ayush Kumar Sharma**
+**Parvinder Kaur**
 
 AI Engineering Enthusiast | Data Science | Machine Learning | Python Developer
 
-📧 Email: your-email@example.com
 
 🔗 LinkedIn:
-https://www.linkedin.com/in/YOUR-LINKEDIN
+[https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/parvinder-kaur-6b416533a/)
 
 💻 GitHub:
-https://github.com/YOUR_USERNAME
+[https://github.com/YOUR_USERNAME](https://github.com/parvinderkaur726268)
 
 ---
 
